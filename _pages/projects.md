@@ -55,7 +55,7 @@ feature_row1:
 🎥__[Recorded presentation](https://youtu.be/p-6cQ5can9o?si=_PpzmgQl2E7s5PqI&t=5084)__
 
 ## Presentations
-1. **<u>M.J. Kim</u>**, "Breaking the wall of display brightness", _Falling Walls Lab Global Finale_, 2026 (Oral), Berlin, Germany
+1. **<u>M.J. Kim</u>**, "Breaking the wall of display brightness", _Falling Walls Lab Global Finale_, 2026 (Oral), Berlin, Germany  
 🎥__[Recorded presentation](https://youtu.be/XBuQTeJ7k5M?si=OR7zRzgKLFNh_BFt)__
 1. **<u>M.J. Kim</u>**, M. L. Brongersma\*, G. Hong\*, "Dynamic optical transparency modulation of scattering media", _UC Berkeley-Stanford Academic Conference_, 2026 (Oral), Mountain View, CA, United States  
 1. **<u>M.J. Kim</u>**, M. L. Brongersma\*, G. Hong\*, "Dynamic optical transparency modulation of scattering media", _Annual Symposium of the Wu Tsai Neurosciences Institute_, 2026 (Poster), Stanford, CA, United States  
