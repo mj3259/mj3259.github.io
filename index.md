@@ -7,7 +7,7 @@ header:
   overlay_filter: "0.6"
   overlay_image: /assets/images/teaser.jpg
 excerpt: >
-  *PhD student, Dept. of Materials Science and Engineering, Stanford University, CA.*<br />
+  *PhD candidate, Dept. of Materials Science and Engineering, Stanford University, CA.*<br />
   <!--Interested in bioelectronic interfaces, flexible and stretchable (opto)electronics, and their biomedical applications-->
 feature_row:
   - image_path: /assets/images/OTC.jpg
