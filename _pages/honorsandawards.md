@@ -30,6 +30,8 @@ excerpt: "Towards a good materials scientist"
 {: reversed="reversed"}
 
 ## 🎓Scholarships
+1. __JW Basic Science Fellowship__, JW Foundation, 2027-2029
+1. __Mogam Science Fellowship__, Mogam Foundation, 2026
 1. __Wu Tsai MBCT Student Membership__, Stanford University, 2026-2029
 1. __Kwanjeong Doctoral Study Abroad Fellowship__, Kwanjeong Foundation, 2025 - 2030
 1. __Woonhae Scholarship__, Woonhae Foundation, 2023 - 2024  
