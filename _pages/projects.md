@@ -38,7 +38,7 @@ feature_row1:
 {% include feature_row id="intro" type="center" %}
 
 ## Journal publications
-1. **<u>M.J. Kim\*</u>**, _Accepted_
+1. **<u>M.J. Kim*</u>**, _Accepted_
 1. **<u>M.J. Kim</u>**, M. L. Brongersma\*, G. Hong\*, _Accepted_
 1. **<u>M.J. Kim<sup>†</sup></u>**, J. Kim<sup>†</sup>, S. Yoo*, "Near-planar light outcoupling structures with finite lateral dimensions for ultra-efficient and optical crosstalk-free OLED displays" _Nat. Commun._ 16 (2025): 11606, DOI: [10.1038/s41467-025-66538-6](https://doi.org/10.1038/s41467-025-66538-6).  
 ✨ __Highlighted in [TechXplore](https://techxplore.com/news/2026-01-oled-screen-brightness-flat-display.html)__
