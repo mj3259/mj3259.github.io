@@ -93,6 +93,14 @@ feature_row1:
 1. H. Cho*, **<u>M.J. Kim<sup>†</sup></u>**, S. Shin<sup>†</sup>, "Perovskite material including muti-functional asymmetric organic spacer and light-emitting device including the same", KR-10-2023-0118990
 {: reversed="reversed"}
 
+## Media Coverage
+1. "학부생 아이디어로 OLED 밝기 효율 2배↑…플렉서블 적용 가능", 2026  
+📰__[Online news (동아사이언스)](https://news.naver.com/mnews/article/584/0000036032?sid=105)__
+1. "KAIST engineers low-power carbon dioxide sensor for real-time health monitoring", 2025  
+🎥__[Interview (KAIST YouTube)](https://youtu.be/KZSNnGvKJJ8?si=w4byGA6n3-HI3GX9)__ 
+📰__[Online news (Chosun Biz)](https://biz.chosun.com/en/en-science/2025/02/10/SCQG7LHXVBFF3GYCMLA4PX47NY/)__
+
+<!--
 ## Media coverage
 1. "Gwangju Science Academy Alumni Relay Interview Series - MinJae Kim", 2026  
 🎥__[Interview (Gwangju Science Academy Alumni Association)](https://youtu.be/jM98pZ5ieRA?si=CXsqnf8WRdhTsBT_)__
@@ -112,6 +120,8 @@ feature_row1:
 🎥__[Interview (국방일보)](https://youtu.be/Z2GATmv5zXw?si=2INrZJXmpOuUtqN7)__ 
 📰__[Online news (국방일보)](https://kookbang.dema.mil.kr/newsWeb/20220215/1/ATCE_CTGR_0020050015/view.do)__
 {: reversed="reversed"}
+-->
+
 
 <!-- {% include feature_row id="feature_row2" type="left" %}
 {% include feature_row id="feature_row1" type="left" %} -->
